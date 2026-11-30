@@ -44,36 +44,37 @@ const appendixData = [
     {
         id: "appendix-d2",
         number: "D.2",
-        title: "White Paper Analysis",
-        description: "Independent research and annotations on white paper structure.",
-        file: "appendices/D2-white-paper-analysis.pdf"
+        title: "White Paper Research and Source Evaluation",
+        description: "Independent research, white paper analysis, source evaluation, and application to the LA28 group project.",
+        file: "appendices/D2-white-paper-research.pdf"
     },
     {
-        id: "appendix-d3",
-        number: "D.3",
-        title: "Source Evaluation",
-        description: "Research and application of source evaluation techniques.",
-        file: "appendices/D3-source-evaluation.pdf"
+        id: "appendix-e1",
+        number: "E.1",
+        title: "Technical News Journal",
+        description: "Journal entries and reflections on recent technical events.",
+        file: "appendices/E1-technical-news-journal.pdf"
     },
     {
-    id: "appendix-e1",
-    number: "E.1",
-    title: "Technical News Journal",
-    description: "Journal entries and reflections on recent technical events.",
-    file: "appendices/E1-technical-news-journal.pdf"
-},
-{
-    id: "appendix-e2",
-    number: "E.2",
-    title: "Technology Podcasts",
-    description: "Podcast resources and reflections on emerging technologies.",
-    file: "appendices/E2-technology-podcasts.pdf"
-},
-{
-    id: "appendix-e3",
-    number: "E.3",
-    title: "Independent Reading Notes",
-    description: "Reading and notetaking on The Deaths of EA.",
-    file: "appendices/E3-reading-notes.pdf"
-},
+        id: "appendix-e2",
+        number: "E.2",
+        title: "Technology Podcasts",
+        description: "Podcast resources and reflections on emerging technologies.",
+        file: "appendices/E2-technology-podcasts.pdf"
+    },
+    {
+        id: "appendix-e3",
+        number: "E.3",
+        title: "Independent Reading Notes",
+        description: "Reading and notetaking on The Deaths of EA.",
+        file: "appendices/E3-reading-notes.pdf"
+    },
+    {
+        id: "appendix-f",
+        number: "F",
+        title: "Beyond the Feed",
+        description: "Independent software development inspired by my SOIET research, including development history, application features, and reflection.",
+        file: "appendices/F-beyond-the-feed.pdf",
+        type: "pdf"
+    },
 ];
