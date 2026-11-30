@@ -537,3 +537,39 @@ section[id] {
     border-color: #56867A;
     box-shadow: 0 0 0 2px #56867A;
 }
+
+.ilp-connection {
+    background: #F5F1E8;
+    border: 1px solid #C9CFC4;
+    border-radius: 8px;
+    padding: 28px;
+    margin: 28px 0;
+}
+
+.ilp-connection h4 {
+    font-family: 'Playfair Display', serif;
+    color: #182D40;
+    font-size: 22px;
+    margin: 12px 0 20px;
+}
+
+.ilp-connection blockquote {
+    border-left: 3px solid #56867A;
+    padding: 8px 20px;
+    margin: 20px 0 8px;
+    font-style: italic;
+    color: #182D40;
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+.ilp-connection .quote-source {
+    font-size: 12px;
+    color: #56867A;
+    margin-bottom: 24px;
+}
+
+.ilp-connection p {
+    line-height: 1.8;
+    margin-bottom: 16px;
+}
