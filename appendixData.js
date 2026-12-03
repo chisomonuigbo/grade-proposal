@@ -77,4 +77,12 @@ const appendixData = [
         file: "appendices/F-beyond-the-feed.pdf",
         type: "pdf"
     },
+    {
+        id: "appendix-g1",
+        number: "G.1",
+        title: "Public Speaking Practice and Self-Reflection",
+        description: "225 minutes of independent presentation rehearsal, filler word correction, verbal communication practice, and reflection on my public speaking development.",
+        file: "appendices/G1-public-speaking.pdf",
+        type: "pdf"
+    },
 ];

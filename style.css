@@ -641,3 +641,12 @@ section[id] {
         grid-template-columns: 1fr;
     }
 }
+
+.activity-grid.single-activity {
+    grid-template-columns: 1fr;
+}
+
+.single-activity .activity-card {
+    width: 100%;
+    box-sizing: border-box;
+}
